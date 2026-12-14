@@ -1,0 +1,13 @@
+/* tamna pozadina stranice */
+body {
+    margin: 0;
+    background: #1a1a1a;
+}
+
+/* crni canvas s bijelim rubom od 5 px */
+canvas {
+    display: block;
+    margin: 20px auto;
+    background: black;
+    border: 5px solid white;
+}
